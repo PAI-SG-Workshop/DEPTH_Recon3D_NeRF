@@ -1,0 +1,61 @@
+{
+  "model": "w4_nerf_s779",
+  "group": "NVS",
+  "stage": "S-train",
+  "metric": "psnr_test_mean",
+  "value": 21.539427185058592,
+  "baseline": null,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 16.586
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-23 17:54:57",
+  "extra": {
+    "seed": 779,
+    "sequence": "KITTI tracking 0005, frames 0-99",
+    "item": "NeuralRadianceFields",
+    "steps": 30000,
+    "psnr_test": [
+      20.26,
+      21.17,
+      20.93,
+      22.64,
+      20.98,
+      21.16,
+      20.85,
+      22.74,
+      22.6,
+      22.07
+    ],
+    "psnr_mean_image": 16.59,
+    "psnr_nearest_train_frame": 19.28,
+    "image_size": [
+      93,
+      310
+    ],
+    "train_frames": 90,
+    "test_frames": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90
+    ],
+    "poses": "OXTS + KITTI calib",
+    "scene_scale_m": 216.1,
+    "peak_vram_gb": 1.96,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.015931440765348574,
+  "last10_loss": 0.006428430283907801,
+  "steps": 30000,
+  "gpu_h": 0.176,
+  "end": "2026-12-23 18:05:31"
+}

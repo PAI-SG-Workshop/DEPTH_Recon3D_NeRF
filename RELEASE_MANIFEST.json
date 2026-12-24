@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "w4_nerf_model.pth",
+      "run": "w4_nerf",
+      "sha256": "b8c16095343443651ee9256d33aec97465821fcd91b886fb2c45cfc51d02710e",
+      "bytes": 929662
+    }
+  ]
+}
